@@ -1,5 +1,975 @@
 [
   {
+    "name": "Brilliant Octopus",
+    "email": "brilliant-octopus@example.com",
+    "phone": "6508887234",
+    "location": "San Francisco",
+    "submitted_at": "2025-01-28 14:32:16.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$185000" },
+    "work_experiences": [
+      { "company": "Google", "roleName": "Senior Software Engineer" },
+      { "company": "Meta", "roleName": "Software Engineer" },
+      { "company": "Stanford University", "roleName": "Research Assistant" }
+    ],
+    "education": {
+      "highest_level": "PhD",
+      "degrees": [
+        {
+          "degree": "PhD",
+          "subject": "Computer Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.8-4.0",
+          "startDate": "2018",
+          "endDate": "2023",
+          "originalSchool": "Stanford University",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Machine Learning", "Python", "TensorFlow", "React", "Kubernetes"]
+  },
+  {
+    "name": "Wise Elephant",
+    "email": "wise-elephant@example.com",
+    "phone": "2125556789",
+    "location": "New York",
+    "submitted_at": "2025-01-28 11:45:22.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$160000" },
+    "work_experiences": [
+      { "company": "McKinsey & Company", "roleName": "Senior Manager" },
+      { "company": "Goldman Sachs", "roleName": "Vice President" },
+      { "company": "JP Morgan", "roleName": "Associate" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Business Administration",
+          "school": "Top Schools",
+          "gpa": "GPA 3.8-4.0",
+          "startDate": "2016",
+          "endDate": "2018",
+          "originalSchool": "Harvard Business School",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Strategic Planning", "Financial Analysis", "Leadership", "Data Analysis"]
+  },
+  {
+    "name": "Swift Falcon",
+    "email": "swift-falcon@example.com",
+    "phone": "3234567890",
+    "location": "Los Angeles",
+    "submitted_at": "2025-01-27 16:20:45.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$145000" },
+    "work_experiences": [
+      { "company": "Netflix", "roleName": "Product Manager" },
+      { "company": "Uber", "roleName": "Senior Product Manager" },
+      { "company": "Airbnb", "roleName": "Product Manager" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2019",
+          "endDate": "2021",
+          "originalSchool": "UC Berkeley",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Product Management", "Agile", "SQL", "A/B Testing", "User Research"]
+  },
+  {
+    "name": "Creative Dolphin",
+    "email": "creative-dolphin@example.com",
+    "phone": "4155551234",
+    "location": "Seattle",
+    "submitted_at": "2025-01-27 09:15:30.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$135000" },
+    "work_experiences": [
+      { "company": "Microsoft", "roleName": "UX Designer" },
+      { "company": "Adobe", "roleName": "Senior UX Designer" },
+      { "company": "Figma", "roleName": "Design Lead" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Human-Computer Interaction",
+          "school": "Top Schools",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "Carnegie Mellon University",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["UX Design", "UI Design", "Figma", "Prototyping", "User Research"]
+  },
+  {
+    "name": "Mighty Lion",
+    "email": "mighty-lion@example.com",
+    "phone": "7737778888",
+    "location": "Chicago",
+    "submitted_at": "2025-01-26 13:42:18.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$175000" },
+    "work_experiences": [
+      { "company": "Stripe", "roleName": "Engineering Manager" },
+      { "company": "Coinbase", "roleName": "Senior Engineer" },
+      { "company": "Square", "roleName": "Staff Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2015",
+          "endDate": "2017",
+          "originalSchool": "MIT",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Engineering Leadership", "Blockchain", "Go", "Python", "Microservices"]
+  },
+  {
+    "name": "Graceful Swan",
+    "email": "graceful-swan@example.com",
+    "phone": "6174445555",
+    "location": "Boston",
+    "submitted_at": "2025-01-26 10:22:45.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$140000" },
+    "work_experiences": [
+      { "company": "Boston Consulting Group", "roleName": "Principal" },
+      { "company": "Bain & Company", "roleName": "Manager" },
+      { "company": "Deloitte", "roleName": "Senior Consultant" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Business Administration",
+          "school": "Top Schools",
+          "gpa": "GPA 3.8-4.0",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "MIT Sloan",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Management Consulting", "Strategy", "Operations", "Analytics"]
+  },
+  {
+    "name": "Bold Eagle",
+    "email": "bold-eagle@example.com",
+    "phone": "2025551234",
+    "location": "Washington DC",
+    "submitted_at": "2025-01-25 15:30:12.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$165000" },
+    "work_experiences": [
+      { "company": "Amazon Web Services", "roleName": "Principal Solutions Architect" },
+      { "company": "IBM", "roleName": "Cloud Architect" },
+      { "company": "Oracle", "roleName": "Senior Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Engineering",
+          "school": "Top Schools",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2012",
+          "endDate": "2014",
+          "originalSchool": "Georgia Tech",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Cloud Architecture", "AWS", "DevOps", "Kubernetes", "Terraform"]
+  },
+  {
+    "name": "Clever Raven",
+    "email": "clever-raven@example.com",
+    "phone": "5125554321",
+    "location": "Austin",
+    "submitted_at": "2025-01-25 12:18:55.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$125000" },
+    "work_experiences": [
+      { "company": "Tesla", "roleName": "Data Scientist" },
+      { "company": "SpaceX", "roleName": "Machine Learning Engineer" },
+      { "company": "Dell Technologies", "roleName": "Software Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Data Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2019",
+          "endDate": "2021",
+          "originalSchool": "University of Texas at Austin",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Machine Learning", "Python", "R", "TensorFlow", "PyTorch"]
+  },
+  {
+    "name": "Noble Peacock",
+    "email": "noble-peacock@example.com",
+    "phone": "3035556789",
+    "location": "Denver",
+    "submitted_at": "2025-01-25 08:45:33.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$115000" },
+    "work_experiences": [
+      { "company": "Palantir", "roleName": "Forward Deployed Engineer" },
+      { "company": "Snowflake", "roleName": "Solutions Engineer" },
+      { "company": "MongoDB", "roleName": "Technical Account Manager" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Computer Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2016",
+          "endDate": "2020",
+          "originalSchool": "University of Colorado Boulder",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Data Engineering", "SQL", "Python", "Big Data", "Analytics"]
+  },
+  {
+    "name": "Agile Cheetah",
+    "email": "agile-cheetah@example.com",
+    "phone": "7025557890",
+    "location": "Las Vegas",
+    "submitted_at": "2025-01-24 14:25:17.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$110000" },
+    "work_experiences": [
+      { "company": "Zappos", "roleName": "Full Stack Developer" },
+      { "company": "MGM Resorts", "roleName": "Senior Developer" },
+      { "company": "Switch", "roleName": "Software Engineer" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Software Engineering",
+          "school": "State Universities",
+          "gpa": "GPA 3.4-3.6",
+          "startDate": "2017",
+          "endDate": "2021",
+          "originalSchool": "University of Nevada Las Vegas",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Full Stack Development", "React", "Node.js", "MongoDB", "JavaScript"]
+  },
+  {
+    "name": "Gentle Whale",
+    "email": "gentle-whale@example.com",
+    "phone": "2065558901",
+    "location": "Seattle",
+    "submitted_at": "2025-01-24 11:12:44.000000",
+    "work_availability": ["part-time"],
+    "annual_salary_expectation": { "part-time": "$75000" },
+    "work_experiences": [
+      { "company": "Tableau", "roleName": "Data Visualization Specialist" },
+      { "company": "Expedia", "roleName": "Business Analyst" },
+      { "company": "T-Mobile", "roleName": "Data Analyst" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Statistics",
+          "school": "Top Schools",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "University of Washington",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Data Visualization", "Tableau", "R", "Statistics", "SQL"]
+  },
+  {
+    "name": "Sharp Hawk",
+    "email": "sharp-hawk@example.com",
+    "phone": "4045559012",
+    "location": "Atlanta",
+    "submitted_at": "2025-01-24 07:58:21.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$130000" },
+    "work_experiences": [
+      { "company": "Mailchimp", "roleName": "Senior Backend Engineer" },
+      { "company": "Home Depot", "roleName": "Software Architect" },
+      { "company": "Delta Airlines", "roleName": "Lead Developer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2016",
+          "endDate": "2018",
+          "originalSchool": "Georgia Institute of Technology",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Backend Development", "Java", "Spring Boot", "Microservices", "AWS"]
+  },
+  {
+    "name": "Bright Phoenix",
+    "email": "bright-phoenix@example.com",
+    "phone": "6025550123",
+    "location": "Phoenix",
+    "submitted_at": "2025-01-23 16:40:15.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$105000" },
+    "work_experiences": [
+      { "company": "Intel", "roleName": "Hardware Engineer" },
+      { "company": "Honeywell", "roleName": "Systems Engineer" },
+      { "company": "Raytheon", "roleName": "Embedded Systems Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Electrical Engineering",
+          "school": "Top Schools",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "Arizona State University",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Hardware Design", "VHDL", "Embedded Systems", "C++", "FPGA"]
+  },
+  {
+    "name": "Curious Panda",
+    "email": "curious-panda@example.com",
+    "phone": "8585551234",
+    "location": "San Diego",
+    "submitted_at": "2025-01-23 13:27:38.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$95000" },
+    "work_experiences": [
+      { "company": "Qualcomm", "roleName": "RF Engineer" },
+      { "company": "Northrop Grumman", "roleName": "Systems Analyst" },
+      { "company": "General Atomics", "roleName": "Research Engineer" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Electrical Engineering",
+          "school": "Top Schools",
+          "gpa": "GPA 3.4-3.6",
+          "startDate": "2018",
+          "endDate": "2022",
+          "originalSchool": "UC San Diego",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["RF Engineering", "MATLAB", "Signal Processing", "Hardware Testing"]
+  },
+  {
+    "name": "Loyal Wolf",
+    "email": "loyal-wolf@example.com",
+    "phone": "9015552345",
+    "location": "Nashville",
+    "submitted_at": "2025-01-23 10:14:52.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$120000" },
+    "work_experiences": [
+      { "company": "HCA Healthcare", "roleName": "DevOps Engineer" },
+      { "company": "Asurion", "roleName": "Cloud Engineer" },
+      { "company": "Nissan", "roleName": "Infrastructure Engineer" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Information Technology",
+          "school": "State Universities",
+          "gpa": "GPA 3.3-3.5",
+          "startDate": "2016",
+          "endDate": "2020",
+          "originalSchool": "Vanderbilt University",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["DevOps", "AWS", "Docker", "Kubernetes", "CI/CD"]
+  },
+  {
+    "name": "Elegant Butterfly",
+    "email": "elegant-butterfly@example.com",
+    "phone": "5035553456",
+    "location": "Portland",
+    "submitted_at": "2025-01-22 15:33:29.000000",
+    "work_availability": ["part-time"],
+    "annual_salary_expectation": { "part-time": "$65000" },
+    "work_experiences": [
+      { "company": "Nike", "roleName": "UX/UI Designer" },
+      { "company": "Intel", "roleName": "Design Researcher" },
+      { "company": "Puppet", "roleName": "Product Designer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Design",
+          "school": "Art Schools",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2019",
+          "endDate": "2021",
+          "originalSchool": "Art Center College of Design",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["UX Design", "UI Design", "Adobe Creative Suite", "Sketch", "Prototyping"]
+  },
+  {
+    "name": "Fearless Tiger",
+    "email": "fearless-tiger@example.com",
+    "phone": "7135554567",
+    "location": "Houston",
+    "submitted_at": "2025-01-22 12:20:06.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$140000" },
+    "work_experiences": [
+      { "company": "ExxonMobil", "roleName": "Petroleum Engineer" },
+      { "company": "Shell", "roleName": "Senior Process Engineer" },
+      { "company": "Chevron", "roleName": "Operations Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Petroleum Engineering",
+          "school": "Top Schools",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2016",
+          "endDate": "2018",
+          "originalSchool": "University of Texas at Austin",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Petroleum Engineering", "Process Optimization", "MATLAB", "Simulation"]
+  },
+  {
+    "name": "Calm Turtle",
+    "email": "calm-turtle@example.com",
+    "phone": "8015555678",
+    "location": "Salt Lake City",
+    "submitted_at": "2025-01-22 09:07:43.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$100000" },
+    "work_experiences": [
+      { "company": "Adobe", "roleName": "Quality Assurance Engineer" },
+      { "company": "Overstock.com", "roleName": "Test Automation Engineer" },
+      { "company": "Vivint", "roleName": "Software Tester" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Computer Science",
+          "school": "State Universities",
+          "gpa": "GPA 3.2-3.4",
+          "startDate": "2017",
+          "endDate": "2021",
+          "originalSchool": "University of Utah",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Quality Assurance", "Test Automation", "Selenium", "Java", "Agile"]
+  },
+  {
+    "name": "Dynamic Leopard",
+    "email": "dynamic-leopard@example.com",
+    "phone": "4155556789",
+    "location": "San Francisco",
+    "submitted_at": "2025-01-21 17:55:14.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$180000" },
+    "work_experiences": [
+      { "company": "Salesforce", "roleName": "Principal Engineer" },
+      { "company": "Twitter", "roleName": "Staff Engineer" },
+      { "company": "Dropbox", "roleName": "Senior Engineer" }
+    ],
+    "education": {
+      "highest_level": "PhD",
+      "degrees": [
+        {
+          "degree": "PhD",
+          "subject": "Computer Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.8-4.0",
+          "startDate": "2015",
+          "endDate": "2020",
+          "originalSchool": "UC Berkeley",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Distributed Systems", "Scala", "Java", "Microservices", "Architecture"]
+  },
+  {
+    "name": "Radiant Hummingbird",
+    "email": "radiant-hummingbird@example.com",
+    "phone": "3105557890",
+    "location": "Los Angeles",
+    "submitted_at": "2025-01-21 14:42:27.000000",
+    "work_availability": ["part-time"],
+    "annual_salary_expectation": { "part-time": "$80000" },
+    "work_experiences": [
+      { "company": "Disney", "roleName": "Animation Software Developer" },
+      { "company": "Pixar", "roleName": "Technical Director" },
+      { "company": "DreamWorks", "roleName": "Pipeline Developer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Graphics",
+          "school": "Art Schools",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "Art Institute of California",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Computer Graphics", "Maya", "Python", "C++", "Rendering"]
+  },
+  {
+    "name": "Steady Rhinoceros",
+    "email": "steady-rhinoceros@example.com",
+    "phone": "6125558901",
+    "location": "Minneapolis",
+    "submitted_at": "2025-01-21 11:29:50.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$125000" },
+    "work_experiences": [
+      { "company": "Target", "roleName": "Senior Data Engineer" },
+      { "company": "Best Buy", "roleName": "Analytics Manager" },
+      { "company": "3M", "roleName": "Business Intelligence Developer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Data Analytics",
+          "school": "State Universities",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "University of Minnesota",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Data Engineering", "SQL", "Python", "Tableau", "ETL"]
+  },
+  {
+    "name": "Innovative Kangaroo",
+    "email": "innovative-kangaroo@example.com",
+    "phone": "4045559012",
+    "location": "Sydney",
+    "submitted_at": "2025-01-20 22:16:33.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$120000" },
+    "work_experiences": [
+      { "company": "Atlassian", "roleName": "Senior Product Manager" },
+      { "company": "Canva", "roleName": "Product Manager" },
+      { "company": "Afterpay", "roleName": "Technical Product Manager" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Engineering Management",
+          "school": "International Institutions",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "University of Sydney",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Product Management", "Agile", "Jira", "Analytics", "Strategy"]
+  },
+  {
+    "name": "Mysterious Fox",
+    "email": "mysterious-fox@example.com",
+    "phone": "4471234567",
+    "location": "London",
+    "submitted_at": "2025-01-20 18:53:19.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$110000" },
+    "work_experiences": [
+      { "company": "DeepMind", "roleName": "Research Scientist" },
+      { "company": "ARM Holdings", "roleName": "Machine Learning Engineer" },
+      { "company": "Babylon Health", "roleName": "AI Engineer" }
+    ],
+    "education": {
+      "highest_level": "PhD",
+      "degrees": [
+        {
+          "degree": "PhD",
+          "subject": "Artificial Intelligence",
+          "school": "Top Schools",
+          "gpa": "GPA 3.8-4.0",
+          "startDate": "2016",
+          "endDate": "2021",
+          "originalSchool": "Imperial College London",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Machine Learning", "Deep Learning", "Python", "TensorFlow", "Research"]
+  },
+  {
+    "name": "Vibrant Parrot",
+    "email": "vibrant-parrot@example.com",
+    "phone": "4930123456",
+    "location": "Berlin",
+    "submitted_at": "2025-01-20 15:40:02.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$95000" },
+    "work_experiences": [
+      { "company": "SAP", "roleName": "Senior Developer" },
+      { "company": "Siemens", "roleName": "Software Architect" },
+      { "company": "BMW Group", "roleName": "Automotive Software Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Software Engineering",
+          "school": "International Institutions",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "Technical University of Munich",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Java", "Spring", "Automotive Software", "Agile", "Git"]
+  },
+  {
+    "name": "Optimistic Bear",
+    "email": "optimistic-bear@example.com",
+    "phone": "81901234567",
+    "location": "Tokyo",
+    "submitted_at": "2025-01-20 12:27:45.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$105000" },
+    "work_experiences": [
+      { "company": "Sony", "roleName": "Robotics Engineer" },
+      { "company": "Toyota", "roleName": "Automation Engineer" },
+      { "company": "SoftBank Robotics", "roleName": "AI Robotics Developer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Robotics Engineering",
+          "school": "International Institutions",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "University of Tokyo",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Robotics", "AI", "C++", "ROS", "Computer Vision"]
+  },
+  {
+    "name": "Serene Owl",
+    "email": "serene-owl@example.com",
+    "phone": "6510987654",
+    "location": "Singapore",
+    "submitted_at": "2025-01-19 19:14:28.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$115000" },
+    "work_experiences": [
+      { "company": "Grab", "roleName": "Senior Backend Engineer" },
+      { "company": "Sea Limited", "roleName": "Platform Engineer" },
+      { "company": "Shopee", "roleName": "Microservices Developer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "National University of Singapore",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Backend Development", "Go", "Microservices", "Docker", "Kubernetes"]
+  },
+  {
+    "name": "Energetic Monkey",
+    "email": "energetic-monkey@example.com",
+    "phone": "4161234567",
+    "location": "Toronto",
+    "submitted_at": "2025-01-19 16:01:11.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$130000" },
+    "work_experiences": [
+      { "company": "Shopify", "roleName": "Full Stack Developer" },
+      { "company": "BlackBerry", "roleName": "Senior Software Engineer" },
+      { "company": "OpenText", "roleName": "Cloud Developer" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Computer Engineering",
+          "school": "Top Schools",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2016",
+          "endDate": "2020",
+          "originalSchool": "University of Toronto",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Full Stack Development", "React", "Ruby on Rails", "JavaScript", "AWS"]
+  },
+  {
+    "name": "Thoughtful Deer",
+    "email": "thoughtful-deer@example.com",
+    "phone": "3112345678",
+    "location": "Amsterdam",
+    "submitted_at": "2025-01-19 12:48:54.000000",
+    "work_availability": ["part-time"],
+    "annual_salary_expectation": { "part-time": "$70000" },
+    "work_experiences": [
+      { "company": "Booking.com", "roleName": "Data Analyst" },
+      { "company": "ING Bank", "roleName": "Business Analyst" },
+      { "company": "Philips", "roleName": "Market Research Analyst" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Business Analytics",
+          "school": "International Institutions",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "University of Amsterdam",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Data Analysis", "SQL", "R", "Business Intelligence", "Market Research"]
+  },
+  {
+    "name": "Resilient Bison",
+    "email": "resilient-bison@example.com",
+    "phone": "3414567890",
+    "location": "Paris",
+    "submitted_at": "2025-01-18 21:35:37.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$100000" },
+    "work_experiences": [
+      { "company": "Airbus", "roleName": "Aerospace Engineer" },
+      { "company": "Thales", "roleName": "Systems Engineer" },
+      { "company": "Safran", "roleName": "Avionics Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Aerospace Engineering",
+          "school": "International Institutions",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2016",
+          "endDate": "2018",
+          "originalSchool": "École Polytechnique",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Aerospace Engineering", "MATLAB", "CAD", "Systems Design", "Avionics"]
+  },
+  {
+    "name": "Ambitious Shark",
+    "email": "ambitious-shark@example.com",
+    "phone": "34912345678",
+    "location": "Madrid",
+    "submitted_at": "2025-01-18 18:22:20.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$85000" },
+    "work_experiences": [
+      { "company": "Telefónica", "roleName": "Network Engineer" },
+      { "company": "Banco Santander", "roleName": "IT Consultant" },
+      { "company": "Repsol", "roleName": "Digital Transformation Specialist" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Telecommunications Engineering",
+          "school": "International Institutions",
+          "gpa": "GPA 3.4-3.6",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "Universidad Politécnica de Madrid",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Network Engineering", "Telecommunications", "Digital Transformation", "Consulting"]
+  },
+  {
+    "name": "Determined Stallion",
+    "email": "determined-stallion@example.com",
+    "phone": "390234567890",
+    "location": "Milan",
+    "submitted_at": "2025-01-18 15:09:03.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$90000" },
+    "work_experiences": [
+      { "company": "Luxottica", "roleName": "Industrial Designer" },
+      { "company": "Ferrari", "roleName": "Design Engineer" },
+      { "company": "Prada Group", "roleName": "Product Designer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Industrial Design",
+          "school": "Art Schools",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "Politecnico di Milano",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Industrial Design", "CAD", "Product Design", "3D Modeling", "Prototyping"]
+  },
+  {
+    "name": "Focused Lynx",
+    "email": "focused-lynx@example.com",
+    "phone": "41791234567",
+    "location": "Zurich",
+    "submitted_at": "2025-01-17 22:55:46.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$140000" },
+    "work_experiences": [
+      { "company": "Credit Suisse", "roleName": "Quantitative Analyst" },
+      { "company": "UBS", "roleName": "Risk Analyst" },
+      { "company": "Swiss Re", "roleName": "Actuarial Analyst" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Financial Mathematics",
+          "school": "Top Schools",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "ETH Zurich",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Quantitative Analysis", "Risk Management", "Python", "R", "Financial Modeling"]
+  },
+  {
     "name": "Clever Monkey",
     "email": "clever-monkey@example.com",
     "phone": "5582981474204",
@@ -167,5 +1137,640 @@
       ]
     },
     "skills": []
+  },
+  {
+    "name": "Strategic Cobra",
+    "email": "strategic-cobra@example.com",
+    "phone": "5511987654321",
+    "location": "São Paulo",
+    "submitted_at": "2025-01-17 19:42:29.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$75000" },
+    "work_experiences": [
+      { "company": "Itaú Unibanco", "roleName": "Senior Business Analyst" },
+      { "company": "Petrobras", "roleName": "Strategy Consultant" },
+      { "company": "Vale", "roleName": "Operations Manager" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Business Administration",
+          "school": "International Institutions",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "Fundação Getulio Vargas",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Strategic Planning", "Business Analysis", "Operations Management", "Consulting"]
+  },
+  {
+    "name": "Spirited Jaguar",
+    "email": "spirited-jaguar@example.com",
+    "phone": "525512345678",
+    "location": "Mexico City",
+    "submitted_at": "2025-01-17 16:29:12.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$65000" },
+    "work_experiences": [
+      { "company": "América Móvil", "roleName": "Software Developer" },
+      { "company": "Grupo Bimbo", "roleName": "IT Specialist" },
+      { "company": "CEMEX", "roleName": "Systems Analyst" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Computer Systems Engineering",
+          "school": "International Institutions",
+          "gpa": "GPA 3.3-3.5",
+          "startDate": "2016",
+          "endDate": "2020",
+          "originalSchool": "Universidad Nacional Autónoma de México",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Software Development", "Java", "SQL", "Systems Analysis", "Mobile Development"]
+  },
+  {
+    "name": "Keen Falcon",
+    "email": "keen-falcon@example.com",
+    "phone": "919876543210",
+    "location": "Mumbai",
+    "submitted_at": "2025-01-16 23:16:55.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$45000" },
+    "work_experiences": [
+      { "company": "Tata Consultancy Services", "roleName": "Senior Developer" },
+      { "company": "Infosys", "roleName": "Technical Lead" },
+      { "company": "Wipro", "roleName": "Software Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Applications",
+          "school": "International Institutions",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "Indian Institute of Technology Bombay",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Java", "Spring Boot", "Microservices", "AWS", "Leadership"]
+  },
+  {
+    "name": "Brilliant Peacock",
+    "email": "brilliant-peacock@example.com",
+    "phone": "911234567890",
+    "location": "Delhi",
+    "submitted_at": "2025-01-16 20:03:38.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$50000" },
+    "work_experiences": [
+      { "company": "Flipkart", "roleName": "Product Manager" },
+      { "company": "Paytm", "roleName": "Senior Product Manager" },
+      { "company": "Ola", "roleName": "Strategy Manager" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Business Management",
+          "school": "International Institutions",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "Indian Institute of Management Delhi",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Product Management", "Strategy", "Analytics", "Agile", "Market Research"]
+  },
+  {
+    "name": "Adaptive Chameleon",
+    "email": "adaptive-chameleon@example.com",
+    "phone": "918012345678",
+    "location": "Bangalore",
+    "submitted_at": "2025-01-16 16:50:21.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$48000" },
+    "work_experiences": [
+      { "company": "Amazon India", "roleName": "Machine Learning Engineer" },
+      { "company": "Microsoft India", "roleName": "AI Researcher" },
+      { "company": "Google India", "roleName": "Data Scientist" }
+    ],
+    "education": {
+      "highest_level": "PhD",
+      "degrees": [
+        {
+          "degree": "PhD",
+          "subject": "Machine Learning",
+          "school": "International Institutions",
+          "gpa": "GPA 3.8-4.0",
+          "startDate": "2016",
+          "endDate": "2021",
+          "originalSchool": "Indian Institute of Science",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Machine Learning", "Deep Learning", "Python", "AI Research", "Data Science"]
+  },
+  {
+    "name": "Daring Condor",
+    "email": "daring-condor@example.com",
+    "phone": "61412345678",
+    "location": "Melbourne",
+    "submitted_at": "2025-01-16 13:37:04.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$125000" },
+    "work_experiences": [
+      { "company": "Commonwealth Bank", "roleName": "DevOps Engineer" },
+      { "company": "Telstra", "roleName": "Cloud Architect" },
+      { "company": "ANZ Bank", "roleName": "Infrastructure Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Information Technology",
+          "school": "International Institutions",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "University of Melbourne",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["DevOps", "Cloud Architecture", "AWS", "Docker", "Terraform"]
+  },
+  {
+    "name": "Majestic Eagle",
+    "email": "majestic-eagle@example.com",
+    "phone": "97212345678",
+    "location": "Tel Aviv",
+    "submitted_at": "2025-01-15 20:24:47.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$135000" },
+    "work_experiences": [
+      { "company": "Mobileye", "roleName": "Computer Vision Engineer" },
+      { "company": "Wix", "roleName": "Senior Full Stack Developer" },
+      { "company": "Check Point", "roleName": "Security Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Vision",
+          "school": "International Institutions",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "Technion - Israel Institute of Technology",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Computer Vision", "Machine Learning", "C++", "Python", "OpenCV"]
+  },
+  {
+    "name": "Clever Octopus",
+    "email": "clever-octopus@example.com",
+    "phone": "97112345678",
+    "location": "Dubai",
+    "submitted_at": "2025-01-15 17:11:30.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$120000" },
+    "work_experiences": [
+      { "company": "Emirates NBD", "roleName": "Blockchain Developer" },
+      { "company": "Dubai Islamic Bank", "roleName": "Fintech Specialist" },
+      { "company": "ADNOC", "roleName": "Digital Innovation Manager" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Financial Technology",
+          "school": "International Institutions",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "American University of Sharjah",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Blockchain", "Fintech", "Smart Contracts", "Solidity", "Digital Innovation"]
+  },
+  {
+    "name": "Persistent Ant",
+    "email": "persistent-ant@example.com",
+    "phone": "5057778888",
+    "location": "Albuquerque",
+    "submitted_at": "2025-01-15 14:58:13.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$90000" },
+    "work_experiences": [
+      { "company": "Los Alamos National Laboratory", "roleName": "Research Scientist" },
+      { "company": "Sandia National Laboratories", "roleName": "Computer Scientist" },
+      { "company": "Intel", "roleName": "Hardware Engineer" }
+    ],
+    "education": {
+      "highest_level": "PhD",
+      "degrees": [
+        {
+          "degree": "PhD",
+          "subject": "Physics",
+          "school": "Top Schools",
+          "gpa": "GPA 3.8-4.0",
+          "startDate": "2015",
+          "endDate": "2020",
+          "originalSchool": "University of New Mexico",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["Physics Research", "Scientific Computing", "MATLAB", "C++", "Quantum Computing"]
+  },
+  {
+    "name": "Wise Tortoise",
+    "email": "wise-tortoise@example.com",
+    "phone": "8045559999",
+    "location": "Richmond",
+    "submitted_at": "2025-01-15 11:45:56.000000",
+    "work_availability": ["part-time"],
+    "annual_salary_expectation": { "part-time": "$60000" },
+    "work_experiences": [
+      { "company": "Capital One", "roleName": "Senior Data Analyst" },
+      { "company": "CarMax", "roleName": "Business Intelligence Manager" },
+      { "company": "Dominion Energy", "roleName": "Analytics Consultant" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Applied Statistics",
+          "school": "Top Schools",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2016",
+          "endDate": "2018",
+          "originalSchool": "Virginia Commonwealth University",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Statistical Analysis", "Business Intelligence", "SQL", "R", "Tableau"]
+  },
+  {
+    "name": "Adventurous Penguin",
+    "email": "adventurous-penguin@example.com",
+    "phone": "9075551111",
+    "location": "Anchorage",
+    "submitted_at": "2025-01-14 18:32:39.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$105000" },
+    "work_experiences": [
+      { "company": "ConocoPhillips Alaska", "roleName": "Petroleum Engineer" },
+      { "company": "BP Alaska", "roleName": "Reservoir Engineer" },
+      { "company": "Alyeska Pipeline Service", "roleName": "Process Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Petroleum Engineering",
+          "school": "State Universities",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "University of Alaska Fairbanks",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Petroleum Engineering", "Reservoir Modeling", "Process Design", "Arctic Operations"]
+  },
+  {
+    "name": "Playful Otter",
+    "email": "playful-otter@example.com",
+    "phone": "8085552222",
+    "location": "Honolulu",
+    "submitted_at": "2025-01-14 15:19:22.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$95000" },
+    "work_experiences": [
+      { "company": "Hawaiian Airlines", "roleName": "Software Engineer" },
+      { "company": "Bank of Hawaii", "roleName": "Systems Analyst" },
+      { "company": "Alexander & Baldwin", "roleName": "IT Manager" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Computer Science",
+          "school": "State Universities",
+          "gpa": "GPA 3.4-3.6",
+          "startDate": "2016",
+          "endDate": "2020",
+          "originalSchool": "University of Hawaii at Manoa",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Software Engineering", "Systems Analysis", "Java", "JavaScript", "Database Design"]
+  },
+  {
+    "name": "Bold Mustang",
+    "email": "bold-mustang@example.com",
+    "phone": "4065553333",
+    "location": "Billings",
+    "submitted_at": "2025-01-14 12:06:05.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$85000" },
+    "work_experiences": [
+      { "company": "Microsoft Billings", "roleName": "Cloud Solutions Architect" },
+      { "company": "First Interstate Bank", "roleName": "IT Director" },
+      { "company": "Yellowstone County", "roleName": "Systems Administrator" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Information Systems",
+          "school": "State Universities",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "Montana State University",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Cloud Architecture", "System Administration", "Microsoft Azure", "IT Management"]
+  },
+  {
+    "name": "Gentle Giant",
+    "email": "gentle-giant@example.com",
+    "phone": "3075554444",
+    "location": "Cheyenne",
+    "submitted_at": "2025-01-13 21:52:48.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$80000" },
+    "work_experiences": [
+      { "company": "Cheyenne Regional Medical Center", "roleName": "Health Informatics Specialist" },
+      { "company": "Warren Federal Credit Union", "roleName": "IT Security Officer" },
+      { "company": "Wyoming Department of Health", "roleName": "Database Administrator" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Health Informatics",
+          "school": "State Universities",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "University of Wyoming",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Health Informatics", "Database Administration", "IT Security", "Healthcare IT"]
+  },
+  {
+    "name": "Swift Gazelle",
+    "email": "swift-gazelle@example.com",
+    "phone": "7015555555",
+    "location": "Fargo",
+    "submitted_at": "2025-01-13 18:39:31.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$75000" },
+    "work_experiences": [
+      { "company": "Microsoft Fargo", "roleName": "Software Development Engineer" },
+      { "company": "Gate City Bank", "roleName": "Application Developer" },
+      { "company": "Bobcat Company", "roleName": "Embedded Software Engineer" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        {
+          "degree": "Bachelor's Degree",
+          "subject": "Computer Engineering",
+          "school": "State Universities",
+          "gpa": "GPA 3.5-3.9",
+          "startDate": "2016",
+          "endDate": "2020",
+          "originalSchool": "North Dakota State University",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Software Development", "Embedded Systems", "C++", "C#", ".NET"]
+  },
+  {
+    "name": "Curious Cat",
+    "email": "curious-cat@example.com",
+    "phone": "6055556666",
+    "location": "Sioux Falls",
+    "submitted_at": "2025-01-13 15:26:14.000000",
+    "work_availability": ["part-time"],
+    "annual_salary_expectation": { "part-time": "$50000" },
+    "work_experiences": [
+      { "company": "Sanford Health", "roleName": "Clinical Data Analyst" },
+      { "company": "First Premier Bank", "roleName": "Business Analyst" },
+      { "company": "Avera Health", "roleName": "Quality Assurance Specialist" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Health Administration",
+          "school": "State Universities",
+          "gpa": "GPA 3.4-3.6",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "University of South Dakota",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Healthcare Analytics", "Clinical Data", "Quality Assurance", "Business Analysis"]
+  },
+  {
+    "name": "Mighty Moose",
+    "email": "mighty-moose@example.com",
+    "phone": "2075557777",
+    "location": "Portland",
+    "submitted_at": "2025-01-12 22:13:57.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$110000" },
+    "work_experiences": [
+      { "company": "WEX", "roleName": "Senior Software Engineer" },
+      { "company": "IDEXX Laboratories", "roleName": "Principal Engineer" },
+      { "company": "Tyler Technologies", "roleName": "Software Architect" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Computer Science",
+          "school": "State Universities",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2016",
+          "endDate": "2018",
+          "originalSchool": "University of Maine",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Software Architecture", "Java", "Spring Framework", "Microservices", "API Design"]
+  },
+  {
+    "name": "Graceful Dolphin",
+    "email": "graceful-dolphin@example.com",
+    "phone": "8025558888",
+    "location": "Burlington",
+    "submitted_at": "2025-01-12 19:00:40.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$95000" },
+    "work_experiences": [
+      { "company": "Ben & Jerry's", "roleName": "Data Scientist" },
+      { "company": "Green Mountain Coffee Roasters", "roleName": "Business Intelligence Analyst" },
+      { "company": "University of Vermont", "roleName": "Research Data Manager" }
+    ],
+    "education": {
+      "highest_level": "PhD",
+      "degrees": [
+        {
+          "degree": "PhD",
+          "subject": "Environmental Science",
+          "school": "State Universities",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2015",
+          "endDate": "2020",
+          "originalSchool": "University of Vermont",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Data Science", "Environmental Analytics", "R", "Python", "Research Methods"]
+  },
+  {
+    "name": "Noble Stallion",
+    "email": "noble-stallion@example.com",
+    "phone": "6035559999",
+    "location": "Manchester",
+    "submitted_at": "2025-01-12 15:47:23.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$100000" },
+    "work_experiences": [
+      { "company": "Liberty Mutual", "roleName": "Senior Actuary" },
+      { "company": "Fidelity Investments", "roleName": "Quantitative Analyst" },
+      { "company": "BAE Systems", "roleName": "Systems Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Applied Mathematics",
+          "school": "State Universities",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2017",
+          "endDate": "2019",
+          "originalSchool": "University of New Hampshire",
+          "isTop50": false
+        }
+      ]
+    },
+    "skills": ["Actuarial Science", "Mathematical Modeling", "Risk Analysis", "Statistics", "SAS"]
+  },
+  {
+    "name": "Creative Hummingbird",
+    "email": "creative-hummingbird@example.com",
+    "phone": "4015550000",
+    "location": "Providence",
+    "submitted_at": "2025-01-11 20:34:06.000000",
+    "work_availability": ["part-time"],
+    "annual_salary_expectation": { "part-time": "$55000" },
+    "work_experiences": [
+      { "company": "CVS Health", "roleName": "UX Designer" },
+      { "company": "Hasbro", "roleName": "Product Designer" },
+      { "company": "Brown University", "roleName": "Digital Media Specialist" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Digital Media",
+          "school": "Art Schools",
+          "gpa": "GPA 3.6-3.9",
+          "startDate": "2018",
+          "endDate": "2020",
+          "originalSchool": "Rhode Island School of Design",
+          "isTop50": true
+        }
+      ]
+    },
+    "skills": ["UX Design", "Product Design", "Digital Media", "Adobe Creative Suite", "Prototyping"]
+  },
+  {
+    "name": "Fierce Lion",
+    "email": "fierce-lion@example.com",
+    "phone": "8605551234",
+    "location": "Hartford",
+    "submitted_at": "2025-01-11 17:20:49.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$130000" },
+    "work_experiences": [
+      { "company": "Aetna", "roleName": "Principal Data Engineer" },
+      { "company": "The Hartford", "roleName": "Senior Analytics Manager" },
+      { "company": "Cigna", "roleName": "Business Intelligence Director" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        {
+          "degree": "Master's Degree",
+          "subject": "Data Science",
+          "school": "Top Schools",
+          "gpa": "GPA 3.7-4.0",
+          "startDate": "2016",
+          "endDate": "2018",
+          "originalSchool": "Yale University",
+          "isTop50": true,
+          "isTop25": true
+        }
+      ]
+    },
+    "skills": ["Data Engineering", "Analytics Management", "Big Data", "Machine Learning", "Leadership"]
   }
 ]
