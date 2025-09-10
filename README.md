@@ -1,12 +1,11 @@
 # 100B-jobs
 
-Welcome to **100B-jobs**, an innovative platform designed to connect talent with opportunities at scale. This repository serves as the foundation for a robust job board, leveraging modern technologies to deliver seamless job discovery, application tracking, and analytics for both job seekers and employers.
+**100B-jobs** is an innovative platform designed to connect talent with opportunities at scale. This repository serves as the foundation for a robust job board, leveraging modern technologies to deliver seamless job discovery, application tracking, and analytics for both job seekers and employers.
 
 ## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
-- [Tech Stack](#tech-stack)
 - [Getting Started](#getting-started)
 - [Usage](#usage)
 - [Contributing](#contributing)
@@ -29,14 +28,6 @@ Welcome to **100B-jobs**, an innovative platform designed to connect talent with
 - **Application Tracking:** Applicants can track the status of their submissions.
 - **Dashboard Analytics:** Visual insights into jobs, applications, and user engagement.
 - **Responsive Design:** Optimized for desktop and mobile devices.
-
-## Tech Stack
-
-- **Frontend:** React.js (or your chosen front-end framework)
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB (or preferred database)
-- **Authentication:** JWT, OAuth
-- **Other:** RESTful APIs, Docker, CI/CD workflows
 
 ## Getting Started
 
