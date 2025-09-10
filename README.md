@@ -10,7 +10,7 @@ There are several ways of editing your application.
 
 **Use Lovable**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/f7fca9b6-b4cb-4ad2-a83b-6aa37018f281) and start prompting.
+Simply visit the [Lovable Project](https://fe-100bjobs.lovable.app/) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
