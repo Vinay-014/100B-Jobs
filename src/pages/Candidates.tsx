@@ -70,14 +70,14 @@ export function Candidates() {
     }
 
     // Availability filter
-    if (filters.availability) {
+    if (filters.availability && filters.availability !== "all") {
       filtered = filtered.filter(candidate =>
         candidate.work_availability.includes(filters.availability)
       );
     }
 
     // Education level filter
-    if (filters.education) {
+    if (filters.education && filters.education !== "all") {
       filtered = filtered.filter(candidate =>
         candidate.education.highest_level.toLowerCase().includes(filters.education.toLowerCase())
       );
@@ -169,7 +169,7 @@ export function Candidates() {
                   <SelectValue placeholder="Select availability" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="">All</SelectItem>
+                  <SelectItem value="all">All</SelectItem>
                   <SelectItem value="full-time">Full-time</SelectItem>
                   <SelectItem value="part-time">Part-time</SelectItem>
                 </SelectContent>
@@ -185,7 +185,7 @@ export function Candidates() {
                   <SelectValue placeholder="Select education" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="">All</SelectItem>
+                  <SelectItem value="all">All</SelectItem>
                   <SelectItem value="phd">PhD</SelectItem>
                   <SelectItem value="master">Master's</SelectItem>
                   <SelectItem value="bachelor">Bachelor's</SelectItem>
