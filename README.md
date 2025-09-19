@@ -2,15 +2,6 @@
 
 **100B-jobs** is an innovative platform designed to connect talent with opportunities at scale. This repository serves as the foundation for a robust job board, leveraging modern technologies to deliver seamless job discovery, application tracking, and analytics for both job seekers and employers.
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Features](#features)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
 
 ## Overview
 
